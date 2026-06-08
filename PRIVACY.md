@@ -1,0 +1,1 @@
+Data is stored locally, anonymized, and deleted within 30 days. No user data is shared.
