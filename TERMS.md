@@ -1,0 +1,1 @@
+This project is for academic research only. No commercial use.
